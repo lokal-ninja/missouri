@@ -1,6 +1,6 @@
 ---
 title: Rayville
 url: /rayville/
-latitude: 39.407
-longitude: -94.09
+latitude: 39.343
+longitude: -94.06
 ---

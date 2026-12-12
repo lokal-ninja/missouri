@@ -1,6 +1,6 @@
 ---
 title: Hermann
 url: /hermann/
-latitude: 38.706
+latitude: 38.705
 longitude: -91.435
 ---
