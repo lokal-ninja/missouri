@@ -1,6 +1,6 @@
 ---
 title: Lathrop
 url: /lathrop/
-latitude: 39.558
-longitude: -94.322
+latitude: 39.547
+longitude: -94.328
 ---
